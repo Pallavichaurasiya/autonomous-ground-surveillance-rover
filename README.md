@@ -1,6 +1,6 @@
 # Autonomous Ground Surveillance Rover (UGV)
 
-## 🛡️ Project Overview
+## Project Overview
 
 This project presents a **modular autonomous ground surveillance rover (UGV)** designed for **perimeter monitoring, reconnaissance, and target tracking applications**. The system integrates **vision-based detection**, a **dual-axis stabilized gimbal**, and a **rugged all-terrain mobility platform** to support continuous surveillance in diverse environments.
 
@@ -8,7 +8,7 @@ The platform is designed with **defence-grade modularity**, allowing rapid adapt
 
 ---
 
-## 🎯 Operational Capabilities
+## Operational Capabilities
 
 * Vision-based **human/animal/object detection**
 * **Pan–tilt gimbal** for stabilized visual tracking
@@ -19,7 +19,7 @@ The platform is designed with **defence-grade modularity**, allowing rapid adapt
 
 ---
 
-## 🧠 System Architecture
+## System Architecture
 
 The system employs a **distributed control architecture**:
 
@@ -30,7 +30,7 @@ The system employs a **distributed control architecture**:
 
 ---
 
-## 🛠️ Mechanical Design (UGV Platform)
+## Mechanical Design (UGV Platform)
 
 * Chassis: Laser-cut lattice structure (high strength-to-weight)
 * Mobility: Six-wheel configuration with front suspension
@@ -42,7 +42,7 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 🔌 Electronics & Control
+## Electronics & Control
 
 * Controller: Arduino-based real-time controller
 * Camera: ESP32-CAM vision module
@@ -52,7 +52,7 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 🧪 Testing & Performance
+## Testing & Performance
 
 * Target detection accuracy: >85%
 * Max ground speed: 2.8 m/s
@@ -62,7 +62,7 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 🪖 Defence Applications
+## Defence Applications
 
 * Border & perimeter surveillance
 * Forward area reconnaissance
@@ -73,7 +73,7 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 🔄 Future Enhancements
+## Future Enhancements
 
 * Encrypted RF communication
 * Thermal & IR camera integration
@@ -83,7 +83,7 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 /mechanical_design     → CAD & STL files
@@ -96,14 +96,15 @@ Designed for **field deployment**, rapid repair, and low logistics footprint.
 
 ---
 
-## 📜 License
+## License
 
 Released under **MIT License** for research and academic evaluation.
 
 ---
 
-## 👤 Author
+## Author
 
 **Pallavi Chaurasiya**
 Mechanical Engineering | Robotics | Autonomous Systems
 LinkedIn: [www.linkedin.com/in/pallavi-chaurasiya-3583922a1](www.linkedin.com/in/pallavi-chaurasiya-3583922a1)
+Email Id: (pallavichaurasiya144@gmail.com)
